@@ -37,13 +37,13 @@ Response:
   "createdAt": "2026-08-15T13:42:00"
 }
 
-### 1. Redirect to original URL
+### 2. Redirect to original URL
 - **Endpoint:** GET /{shortcode}
 Response (302 Found):
 
 Header: Location: https://example.com/articles/2026/how-to-build-microservices
 
-3. Analytics / Click Statistics
+### 3. Analytics / Click Statistics
 - **Endpoint:** `POST /api/v1/urls/{shortcode}/stats`
 - Response: 200 OK
 {
